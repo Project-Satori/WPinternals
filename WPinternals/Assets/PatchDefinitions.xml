@@ -4820,8 +4820,12 @@ DEALINGS IN THE SOFTWARE.
           </TargetFile>
           <TargetFile Path="Windows\System32\ci.dll" HashOriginal="7CA951F4A580C923D12FB09B2EEBD35E2F6BE8A5" HashPatched="F05FE96FB9952B57BC1C3079258202858578732D">
             <Patches>
+              <Patch Address="0x00027850" OriginalBytes="7F7457AF" PatchedBytes="00BF00BF" />
+              <Patch Address="0x00027862" OriginalBytes="7FF44EAF" PatchedBytes="00BF00BF" />
+              <Patch Address="0x0002786A" OriginalBytes="7FF44AAF" PatchedBytes="00BF00BF" />
+              <Patch Address="0x00027876" OriginalBytes="3FF444AF" PatchedBytes="00BF00BF" />
               <Patch Address="0x000179FC" OriginalBytes="1BD1" PatchedBytes="1BE0" />
-              <Patch Address="0x00000158" OriginalBytes="3E6A0700" PatchedBytes="3E790700" />
+              <Patch Address="0x00000158" OriginalBytes="3E6A0700" PatchedBytes="4FE20600" />
             </Patches>
             <Obsolete />
           </TargetFile>
